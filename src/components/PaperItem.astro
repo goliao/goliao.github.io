@@ -2,12 +2,15 @@
 import { formatMonth } from '../lib/format.js';
 const { paper } = Astro.props;
 const l = paper.links ?? {};
-const primary = l.journal || l.ssrn || l.pdf || '';
+const primary = l.journal || l.nber || l.ssrn || l.pdf || '';
 const linkRow = [
   l.ssrn && ['SSRN', l.ssrn],
+  l.nber && ['NBER', l.nber],
+  l.doi && ['DOI', l.doi],
   l.journal && ['Journal', l.journal],
   l.pdf && ['PDF', l.pdf],
   l.mirror && ['Mirror', l.mirror],
+  l.site && ['Site', l.site],
   l.slides && ['Slides', l.slides],
   l.video && ['Video', l.video],
   l.code && ['Code', l.code],

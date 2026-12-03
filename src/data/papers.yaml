@@ -14,23 +14,31 @@
   links:
     pdf: "https://www.kansascityfed.org/documents/18555/prasad.pdf"
     mirror: "/papers/liao_prasad_zhang_jacksonhole_2026.pdf"
+    nber: "https://www.nber.org/papers/w35822"
+    doi: "https://doi.org/10.3386/w35822"
   press:
     - { outlet: "Axios", url: "https://www.axios.com/2026/08/28/us-dollar-stablecoins-usdc" }
+    - { outlet: "OMFIF", url: "https://www.omfif.org/2026/09/innovation-raises-the-sovereignty-premium/" }
   topics: [stablecoins, fx]
   featured: true
-  note: "How stablecoins and tokenization reshape currency competition and dollar dominance."
+  featured_order: 2
+  note: "How stablecoins and tokenization reshape currency competition and dollar dominance. The Foreign Affairs essay “The Paradox of Dollar Dominance” is based on this paper."
 
 - title: "Five Facts About Stablecoins"
   authors: [Lin William Cong, Eswar S. Prasad, Tony Zhang]
-  date: "2026-06"
+  date: "2026-11"
   status: working
   venue: ""
   journal_tag: ""
   links:
     ssrn: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6930198"
+    nber: "https://www.nber.org/papers/w36038"
+    doi: "https://doi.org/10.3386/w36038"
+    site: "https://stablecoinfivefacts.org/"
   press: []
   topics: [stablecoins]
   featured: true
+  featured_order: 3
   note: "Five facts about payment stablecoins, documented from granular blockchain data, 2020–2025."
 
 - title: "Risk-based Capital for Stable Value Tokens"
@@ -196,6 +204,7 @@
     - { outlet: "VoxEU", url: "https://voxeu.org/article/currency-hedging-exchange-rate-movement-and-dollar-swap-line-usage-during-covid-19" }
   topics: [fx]
   featured: true
+  featured_order: 4
   note: "Currency hedging links external imbalances to exchange rates, the cross-currency basis, and option skew."
 
 - title: "Rare Disaster Probability and Options Pricing"
@@ -311,7 +320,7 @@
     mirror: "/papers/arc_litepaper_2025.pdf"
   press: []
   topics: [arc, tokenization, stablecoins]
-  featured: true
+  featured: false
   note: "Litepaper: USDC as native gas, deterministic sub-second settlement finality, and opt-in privacy."
 
 - title: "Securely Embedding Messages in Transaction Records in Blockchain Systems"

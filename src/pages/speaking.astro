@@ -26,9 +26,12 @@ const KIND = { keynote: 'Keynote', panel: 'Panel', invited: 'Invited talk', disc
       <span class="title">{t.event}</span>
       <span class="coauthors"> · {formatMonth(t.date)}{t.location ? ` · ${t.location}` : ''}</span>
       <p class="note">{KIND[t.kind] ?? t.kind}: “{t.title}”</p>
-      {(t.links?.video || t.links?.slides) && (
+      {(t.links?.video || t.links?.slides || t.links?.page) && (
         <div class="links">
-          {t.links.video && <a href={t.links.video}>Video</a>}{t.links.video && t.links.slides && ' · '}
+          {t.links.page && <a href={t.links.page}>Program</a>}
+          {t.links.page && (t.links.video || t.links.slides) && ' · '}
+          {t.links.video && <a href={t.links.video}>Video</a>}
+          {t.links.video && t.links.slides && ' · '}
           {t.links.slides && <a href={t.links.slides}>Slides</a>}
         </div>
       )}

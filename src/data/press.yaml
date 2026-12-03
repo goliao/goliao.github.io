@@ -1,10 +1,30 @@
 # Selected media & podcast appearances and coverage — newest first.
 # dates: quoted "YYYY-MM" or "YYYY"
 
+- outlet: "The DeFi Decoded Podcast"
+  headline: "These Two Companies Might Dominate the Next Era of Finance — with Ken Ng"
+  url: "https://podcasts.apple.com/us/podcast/these-two-companies-might-dominate-the-next-era/id1582681835?i=1000789050896"
+  date: "2026-09"
+
+- outlet: "OMFIF"
+  headline: "Innovation Raises the Sovereignty Premium — on the Jackson Hole paper"
+  url: "https://www.omfif.org/2026/09/innovation-raises-the-sovereignty-premium/"
+  date: "2026-09"
+
 - outlet: "Axios"
   headline: "New Financial Tech Could Strengthen U.S. Dollar's Dominance — on the Jackson Hole paper"
   url: "https://www.axios.com/2026/08/28/us-dollar-stablecoins-usdc"
   date: "2026-08"
+
+- outlet: "Privacy Podcast"
+  headline: "Stablecoins, Privacy and the Future of Finance"
+  url: "https://www.podchaser.com/podcasts/privacy-podcast-6435641/episodes/stablecoins-privacy-and-the-fu-301955154"
+  date: "2026-07"
+
+- outlet: "Talking Tokens (Solana Media)"
+  headline: "From the Federal Reserve to Circle: What Most People Are Getting Wrong About Onchain Finance"
+  url: "https://solana.com/podcasts/talking-tokens/episodes/from-the-federal-reserve-to-circle-what-most-people-are-getting-wrong-about-onchain-finance-gordon-liao-e3kucoe"
+  date: "2026-06"
 
 - outlet: "Bits + Bips (Unchained)"
   headline: "Why Hyperliquid Chose USDC & the 30-Year Breaks 5%"

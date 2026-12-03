@@ -1,6 +1,15 @@
 # Op-eds, columns, and commentary — newest first.
 # kind: op-ed | column | explainer
 
+- outlet: "Foreign Affairs"
+  title: "The Paradox of Dollar Dominance: How Technology Is—and Isn’t—Changing the Global Economy"
+  url: "https://www.foreignaffairs.com/economics/paradox-dollar-dominance"
+  date: "2026-11"
+  kind: op-ed
+  featured: true
+  featured_order: 1
+  note: "With Eswar Prasad and Tony Zhang. Based on a paper prepared for the August 2026 Jackson Hole Economic Policy Symposium."
+
 - outlet: "World Economic Forum"
   title: "'Code as Law': The Tokenization of Financial Assets and the Paradox of Programmability"
   url: "https://www.weforum.org/stories/2024/10/tokenization-financial-assets-crypto-programmable-paradox/"

@@ -9,7 +9,29 @@ import press from '../data/press.yaml';
 import writing from '../data/writing.yaml';
 
 const byDate = (a, b) => String(b.date).localeCompare(String(a.date));
-const featured = papers.filter(p => p.featured).sort(byDate).slice(0, 4);
+const featuredPapers = papers
+  .filter(p => p.featured)
+  .map(p => ({
+    title: p.title,
+    href: p.links?.journal || p.links?.nber || p.links?.ssrn || p.links?.pdf,
+    journal_tag: p.journal_tag,
+    venue: p.venue && !p.journal_tag ? p.venue : '',
+    note: p.note,
+    featured_order: p.featured_order ?? 99,
+  }));
+const featuredWriting = writing
+  .filter(w => w.featured)
+  .map(w => ({
+    title: w.title,
+    href: w.url,
+    journal_tag: '',
+    venue: w.outlet,
+    note: w.note,
+    featured_order: w.featured_order ?? 99,
+  }));
+const featured = [...featuredWriting, ...featuredPapers].sort(
+  (a, b) => a.featured_order - b.featured_order,
+);
 const latestTalk = [...talks].sort(byDate)[0];
 const latestPress = [...press].sort(byDate)[0];
 const latestWriting = [...writing].sort(byDate)[0];
@@ -33,13 +55,13 @@ const quick = [
     <div class="section-label">Selected work</div>
     {featured.map(p => (
       <div class="item">
-        <span class="title"><a href={p.links?.journal || p.links?.ssrn || p.links?.pdf}>{p.title}</a></span>
+        <span class="title">{p.href ? <a href={p.href}>{p.title}</a> : p.title}</span>
         {p.journal_tag && <span class="pill-journal">{p.journal_tag}</span>}
-        {p.venue && !p.journal_tag && <span class="coauthors"> — {p.venue}</span>}
+        {p.venue && <span class="coauthors"> — {p.venue}</span>}
         {p.note && <span class="coauthors"> — {p.note}</span>}
       </div>
     ))}
-    <p class="see-all"><a href="/research/">All research →</a></p>
+    <p class="see-all"><a href="/writing/">All writing →</a> · <a href="/research/">All research →</a></p>
   </section>
 
   {/* Recent strip hidden 2026-09 (stale) — restore by uncommenting.

@@ -2,6 +2,41 @@
 # kind: keynote | panel | invited | discussion
 # dates: quoted "YYYY-MM" or "YYYY" (year-only when the month isn't verified)
 
+- event: "ESSEC–Amundi Chair webinar"
+  title: "Five Facts About Stablecoins"
+  date: "2026-11"
+  location: "virtual"
+  kind: invited
+  links: { page: "https://essec-amundi-chair.essec.edu/webinars/webinar-1-november-2026" }
+
+- event: "2026 U.S. Treasury Market Conference"
+  title: "Treasury Market Functioning After GENIUS: Stablecoins, Tokenized Deposits, and Short-Term Funding"
+  date: "2026-09"
+  location: "New York, NY"
+  kind: panel
+  links: { page: "https://www.newyorkfed.org/newsevents/events/markets/2026/0922-2026" }
+
+- event: "Jackson Hole Economic Policy Symposium"
+  title: "Financial Innovation and the International Monetary System"
+  date: "2026-08"
+  location: "Jackson Hole, WY"
+  kind: invited
+  links: { page: "https://www.kansascityfed.org/documents/18555/prasad.pdf" }
+
+- event: "Fifth Conference on the International Roles of the U.S. Dollar"
+  title: "Five Facts About Stablecoins"
+  date: "2026-06"
+  location: "Washington, D.C."
+  kind: invited
+  links: { page: "https://www.federalreserve.gov/conferences/fifth-conference-on-the-international-roles-of-the-us-dollar.htm" }
+
+- event: "Fifth Conference on the International Roles of the U.S. Dollar"
+  title: "Financial Innovation and the Future of the Dollar’s International Role"
+  date: "2026-06"
+  location: "Washington, D.C."
+  kind: panel
+  links: { page: "https://www.federalreserve.gov/conferences/fifth-conference-on-the-international-roles-of-the-us-dollar.htm" }
+
 - event: "ETHDenver"
   title: "Making Onchain Agents Useful"
   date: "2026-03"
