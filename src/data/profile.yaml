@@ -2,29 +2,35 @@ role: "Chief Economist & Head of Research · Circle (NYSE: CRCL)"
 headshot: "/img/headshot_GL_4ss.jpg"
 
 bio_short: >-
-  Gordon Y. Liao is Chief Economist and Head of Research at Circle (NYSE: CRCL),
-  the issuer of USDC. He previously served as a senior economist at the Federal
-  Reserve Board, led research at Uniswap Labs, and traded fixed income at the
-  Harvard endowment. His research has been published in the Review of Financial
-  Studies and the Journal of Financial Economics. He holds a Ph.D. in Economics
-  and an A.B. in Applied Mathematics from Harvard.
+  Gordon Y. Liao works on how financial markets move onchain. He is Chief
+  Economist and Head of Research at Circle (NYSE: CRCL), the issuer of USDC,
+  where he leads economic research and R&D, including the design of Arc, a
+  blockchain built for stablecoin finance, and capital standards for digital
+  dollars. Earlier he managed fixed-income portfolios at the Harvard endowment,
+  served as a senior economist at the Federal Reserve Board working on
+  short-term funding markets, and led research at Uniswap Labs. His research
+  appears in the Review of Financial Studies and the Journal of Financial
+  Economics, and he has written for Foreign Affairs. He holds a Ph.D. in
+  Economics from Harvard.
 
 bio_long: >-
-  Gordon Y. Liao is Chief Economist and Head of Research at Circle (NYSE: CRCL),
-  a leading financial services firm building payment infrastructure for the
-  internet and the issuer of USDC. He is also a Research Fellow at the Cornell
-  Fintech Initiative, co-chair of the National Association for Business
-  Economics Finance Roundtable, and a Term Member of the Council on Foreign
-  Relations. His career spans finance, policy, and technology: fixed-income
-  relative value trading at the Harvard endowment, machine learning and AI at
-  Kensho, policy advising as a senior economist at the Federal Reserve Board of
-  Governors, and leading research and development in decentralized finance and
+  Gordon Y. Liao works on how financial markets move onchain. He is Chief
+  Economist and Head of Research at Circle (NYSE: CRCL), a leading financial
+  services firm building payment infrastructure for the internet and the issuer
+  of USDC. His career spans finance, policy, and technology. It includes
+  fixed-income relative value trading at the Harvard endowment and policy
+  advising as a senior economist at the Federal Reserve Board of Governors, as
+  well as leading research and development in decentralized finance and
   tokenization at Uniswap Labs and Circle, where he helped design Arc, a Layer-1
-  blockchain built for stablecoin finance. His research has been published in
-  the Review of Financial Studies and the Journal of Financial Economics, and
-  his work has been featured in Bloomberg, the Wall Street Journal, Barron's,
-  and Foreign Affairs, among others. He holds a Ph.D. in Economics from Harvard
-  University and an A.B. in Applied Mathematics from Harvard College.
+  blockchain built for stablecoin finance. He also worked on machine learning
+  and AI at Kensho. His research has been published in the Review of Financial
+  Studies and the Journal of Financial Economics, and his work has been featured
+  in Bloomberg, the Wall Street Journal, Barron's, and Foreign Affairs, among
+  others. He is also a Research Fellow at the Cornell Fintech Initiative,
+  co-chair of the National Association for Business Economics Finance
+  Roundtable, and a Term Member of the Council on Foreign Relations. He holds a
+  Ph.D. in Economics from Harvard University and an A.B. in Applied Mathematics
+  from Harvard College.
 
 affiliations:
   - "Council on Foreign Relations Term Member"
@@ -33,6 +39,8 @@ affiliations:
   - "WEF Global Future Council Member"
 
 expertise:
+  - "Tokenized securities & market structure"
+  - "Regulated digital asset markets"
   - "Stablecoins & tokenized money"
   - "Monetary policy & the dollar system"
   - "Agentic economy & payments"
@@ -41,6 +49,8 @@ expertise:
   - "Blockchain infrastructure & quantum risk"
 
 speaking_topics:
+  - title: "When Markets Never Close"
+    blurb: "How tokenized equities can trade around the clock, and what continuous trading means for prices, liquidity, settlement, and investor protection."
   - title: "The Stablecoin Standard"
     blurb: "How payment stablecoins become reserve infrastructure for the digital dollar — from an economist who helped write the capital rules for stablecoin issuers."
   - title: "From the Fed to DeFi"

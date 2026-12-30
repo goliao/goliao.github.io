@@ -31,12 +31,12 @@ node scripts/check-urls.mjs src/data/*.yaml
 ## Site Structure
 
 - `src/data/*.yaml` — **all content lives here**; routine updates only touch these:
-  - `papers.yaml` — research (status: working | published | technical | other; topic tags drive `/tokenisation/`; `featured: true` on exactly 4 papers drives homepage Selected Work)
+  - `papers.yaml` — research (status: working | published | technical | other; topic tags drive `/tokenized-markets/`; `featured: true` on exactly 4 papers drives homepage Selected Work)
   - `talks.yaml` — speaking engagements (kind: keynote | panel | invited | discussion)
   - `press.yaml` — media & podcast appearances
   - `writing.yaml` — op-eds, columns, explainers
   - `profile.yaml` — bios, affiliations, expertise, speaking topics, social links
-- `src/pages/` — one `.astro` file per page (index, research, speaking, media, writing, cv, tokenisation, 404)
+- `src/pages/` — one `.astro` file per page (index, research, speaking, media, writing, cv, tokenized-markets, 404)
 - `src/layouts/Base.astro` — shared head/nav/footer; navigation is hardcoded here
 - `src/components/` — `PaperItem.astro` (paper rendering), `PersonSchema.astro` (JSON-LD)
 - `src/styles/global.css` — design tokens ("Refined Academic": paper #FFFDF9, ink #1C1A17, bronze #8A6D3B) + print stylesheet for the speaking one-sheet

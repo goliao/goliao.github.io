@@ -14,7 +14,7 @@ const schema = {
   ],
   memberOf: profile.affiliations.map(a => ({ '@type': 'Organization', name: a })),
   sameAs: [profile.social.x, profile.social.linkedin, profile.social.scholar, profile.social.ssrn].filter(Boolean),
-  knowsAbout: ['Stablecoins', 'Decentralized Finance', 'Monetary Policy', 'Tokenization', 'Payment Systems', 'Exchange Rate Determination', 'Financial Stability', 'Blockchain Infrastructure', 'USDC'],
+  knowsAbout: ['Stablecoins', 'Decentralized Finance', 'Monetary Policy', 'Tokenization', 'Payment Systems', 'Exchange Rate Determination', 'Financial Stability', 'Blockchain Infrastructure', 'USDC', 'Tokenized Securities', 'Real-World Assets', 'Capital Markets', 'Market Structure'],
 };
 ---
 <script type="application/ld+json" set:html={JSON.stringify(schema)} />

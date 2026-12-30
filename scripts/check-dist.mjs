@@ -29,7 +29,7 @@ const REQUIRED_ASSETS = [
 const REQUIRED_PAGES = [
   'index.html', '404.html',
   'research/index.html', 'speaking/index.html', 'media/index.html',
-  'writing/index.html', 'cv/index.html', 'tokenisation/index.html',
+  'writing/index.html', 'cv/index.html', 'tokenized-markets/index.html', 'tokenisation/index.html',
   'sitemap-index.xml',
 ];
 
